@@ -71,3 +71,6 @@ build/
 .vscode/
 *.exe
 *.dll
+
+run.ps1
+Demo.md
