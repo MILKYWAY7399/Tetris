@@ -10,5 +10,5 @@ const Color cyan = {21,204,209,255};
 const Color blue = {13,64,216,255};
 
 std::vector<Color> GetCellColors(){
-    return {darkGrey,green, red, orange, yellow, purple, cyan, blue};
+    return {darkGrey, green, red, orange, yellow, purple, cyan, blue};
 }

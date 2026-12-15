@@ -32,6 +32,11 @@ find_package(raylib CONFIG REQUIRED)
 add_executable(Tetris
     src/main.cpp
     src/grid.cpp
+    src/position.cpp
+    src/colors.cpp
+    src/block.cpp
+    src/blocks.cpp
+
 )
 
 # ----------------------------------
