@@ -12,6 +12,7 @@ int main(){
     grid.Print();
 
     ZBlock block = ZBlock();
+    block.Move(4,3);
 
     while(WindowShouldClose() == false)
     {   
