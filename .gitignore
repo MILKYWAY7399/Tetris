@@ -72,5 +72,6 @@ build/
 *.exe
 *.dll
 
+images/
 run.ps1
 Demo.md
